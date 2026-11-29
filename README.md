@@ -4,16 +4,16 @@
 
 从量子态与算符出发，依次学习量子动力学、角动量、对称性、近似方法、散射、全同粒子和相对论量子力学。阅读器把中文讲解、计算笔记、配套习题和参考材料放在同一个离线界面中，便于按章学习、对照推导和查找概念。
 
-**憨味米和 Chat GPT 制作。** 主线依据 J. J. Sakurai（樱井纯）、Jim Napolitano（拿波里塔诺）《现代量子力学（原书第3版）》中文版整理。本项目含 AI 辅助内容，是非官方学习资料；请结合原著、课程要求和自己的推导使用。
+**憨味米和 Chat GPT 制作。** 主线依据 J. J. Sakurai（樱井纯）、Jim Napolitano（拿波里塔诺）《现代量子力学（原书第3版）》中文版整理。这份非官方学习资料由 AI 辅助制作。可以直接在 App 内按章学习，需要核对原文时可关联自己的教材 PDF。
 
-**[下载 Windows 完整离线 App v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/app-v1.0.1/Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip)** · [v1.0.1 发布说明](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/app-v1.0.1) · [使用说明](docs/USAGE.md) · [常见问题](docs/FAQ.md) · [验收记录](docs/VALIDATION.md)
+**[下载 Windows 完整离线 App v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/content-2026-11-29-f191a9924a/Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip)** · [本次内容更新说明](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/content-2026-11-29-f191a9924a) · [使用说明](docs/USAGE.md) · [常见问题](docs/FAQ.md) · [验收记录](docs/VALIDATION.md)
 
-**[下载安卓版 APK v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/android-v1.0.1/Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk)** · [安卓发布说明](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/android-v1.0.1) · [安卓安装、校验与实测范围](docs/ANDROID.md)
+**[下载安卓版 APK v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/content-2026-11-29-f191a9924a/Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk)** · [本次内容更新说明](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/content-2026-11-29-f191a9924a) · [安卓安装、校验与实测范围](docs/ANDROID.md)
 
 | 使用设备 | 下载文件 | 操作方式 |
 |---|---|---|
-| 安卓手机 / 平板 | [Android APK v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/android-v1.0.1/Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk)，约 166 MB | 下载后安装 APK；不需要解压 |
-| Windows 电脑 | [Windows x64 ZIP v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/app-v1.0.1/Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip) | 完整解压后运行 EXE |
+| 安卓手机 / 平板 | [Android APK v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/content-2026-11-29-f191a9924a/Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk)，约 169 MB | 下载后安装 APK；不需要解压 |
+| Windows 电脑 | [Windows x64 ZIP v1.0.1](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/content-2026-11-29-f191a9924a/Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip) | 完整解压后运行 EXE |
 
 安卓版要求 **Android 8.0 或更新版本、已启用的 Android System WebView 124 或更新版本**。公式、目录、搜索和习题随 APK 提供，安装后可断网阅读，不需要 Obsidian。只提供 APK 安装包，没有 iOS 版。
 
@@ -27,7 +27,7 @@
 
 ## 怎样使用这套资料
 
-- **配合课程学习**：先读本节讲解，理清物理对象、符号约定和适用条件，再切换到计算笔记与习题。
+- **第一次学一节**　从首页按章打开主讲页，按物理问题、符号约定、关键推导和完整算例的顺序阅读。§1.1 可以跟着画三级自旋分析器并算每个出口的计数，§6.2 从各个源点传播到一个探测点的幅推到双源干涉。
 - **复习与查阅**：用目录和全文搜索定位概念，在同节材料、上下节和引用段落之间来回对照。
 - **自学与验算**：保留自己的推导过程，对原书题目、补充计算和待核对项分别判断；不要把已有解答当成免于检查的标准答案。
 
@@ -35,7 +35,7 @@
 
 ## 内容范围
 
-主笔记覆盖 **8 章、60 节、214 篇材料**，配有 **179 幅笔记图片和 303 项附件**。
+主笔记覆盖 **8 章、60 节、214 篇材料**，配有 **187 幅笔记图片和 311 项附件**。
 
 | 章节 | 节数 | 主要内容 |
 |---|---:|---|
@@ -66,10 +66,10 @@
 
 - **中文目录与导航**：按章、按节阅读，在讲解、计算笔记和习题之间切换。
 - **全文搜索**：`Ctrl+K` 或搜索按钮；搜索覆盖主笔记、补充习题和专题，共 432 个检索条目。
-- **离线数学排版**：主笔记 39,861 处公式预排为本地矢量图像；补充站随包提供 KaTeX 与字体，公式显示不依赖网络。
+- **离线数学排版**：主笔记 42,025 处公式预排为本地矢量图像；补充站随包提供 KaTeX 与字体，公式显示不依赖网络。
 - **图片与引用**：图片放大、页内目录、内部链接与已存在的段落锚点；引用原著的公式编号保留原约定。
 - **阅读设置**：首页的“继续上次阅读”会回到上次读到的段落。亮暗主题、正文字号和自测勾选保存在本机。
-- **做题与自测**　171 道补充题各有可搜索的“本题第一步”。本版修复了 69 道题中的 131 处公式。讲义与习题共有 1,467 项可勾选自测，重新打开阅读器后仍可查看。
+- **做题与自测**　171 道补充题各有可搜索的“本题第一步”。各节主讲页还给出一题变式，可先独立作答，再展开提示与解答。
 - **正常摘录与打印**：保留复制、截图和打印；阅读页与打印页保留“憨味米和 Chat GPT 制作”及版本信息。
 - **版本与校验**：启动时检查内容；安卓使用“更多 → 版本与校验”，Windows 使用上方按钮或 `Alt+V`。
 
@@ -77,7 +77,7 @@
 
 ## Windows 下载和运行
 
-1. 前往 [Windows v1.0.1 Release](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/app-v1.0.1)，下载 **`Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip`** 和 `SHA256SUMS.txt`。
+1. 前往 [Windows v1.0.1 Release](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/content-2026-11-29-f191a9924a)，下载 **`Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip`** 和 `SHA256SUMS.txt`。
 2. **完整解压**到自己拥有的本地文件夹；不要在压缩软件预览窗口内运行，也不要从 UNC 网络共享路径启动。
 3. 双击 **`高等量子力学阅读器.exe`**，等待启动校验结束。
 4. 保留同目录下的 `runtime`、DLL、配置、签名与许可文件。分享给朋友时发送完整 ZIP，不能只发送 EXE。
@@ -102,16 +102,16 @@ GitHub 的 **Source code (zip / tar.gz)** 是本仓库说明文件的快照，**
 
 | 项目 | 值 |
 |---|---|
-| GitHub 发布标签 | `app-v1.0.1` |
+| GitHub 发布标签 | `content-2026-11-29-f191a9924a` |
 | App | `1.0.1 / HWM-AQM-APP-v1.0.1` |
-| 内容版本 | `HWM-AQM-WEB-20261116-v1`，修订于 2026-11-20 |
-| ZIP 大小 | **490,291,660 字节**，约 490 MB / 467.6 MiB |
+| 内容版本 | `HWM-AQM-WEB-20261116-v1`，修订 `2026-11-29-f191a9924a` |
+| ZIP 大小 | **493,431,791 字节**，约 493.4 MB / 470.6 MiB |
 | 文件名 | `Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip` |
 
 ZIP SHA-256：
 
 ```text
-ab50fb669a2d41261b1bdbf4feab2e979dc177b606ab0e0c79431bfb5c22a34c
+cb36db69b8ed80400bf0fa1688aae114d7107475d3e3fbe7b5d86c06482161dc
 ```
 
 可在下载目录用 PowerShell 核对：
@@ -134,9 +134,9 @@ Windows App 使用独立的临时会话，不使用或修改个人浏览器资�
 
 ## 验收范围
 
-Windows v1.0.1 在断网环境中连续启动了三次，核对了自测勾选、续读位置和本地教材的恢复及移除。171 道补充题的 2,309 个解答公式均已打开检查。分享 ZIP 在全新位置解压后，正式程序验证了 277 个发行文件及 23,952 项内容资源的指纹，并实际从首页搜到了补充题 1.3。[完整验收记录](docs/VALIDATION.md)
+Windows 正式版从首页逐节进入 60 个主讲页，均读到新版讲解和展开前的变式题面。另在未关联教材 PDF 的断网环境中逐节检查了公式、插图和自测解答。分享包解压后通过发行签名、277 个清单文件及 25,071 项内容资源的指纹校验。[完整验收记录](docs/VALIDATION.md)
 
-安卓版另在 Android 15 模拟器中做了断网安装与运行、目录、搜索、公式、图片、主题字号、PDF、打印、重启恢复和篡改拒绝检查。**尚未在实体手机或其他 Android 系统版本上测试。** [安卓验收范围](docs/ANDROID.md#本轮实测)
+Android 15 模拟器在飞行模式下，从首页实际读过 §1.1 和 §6.2，并展开了两节自测。手机宽度下可完整阅读两个概率分母、式（6.36）及双源干涉的展开步骤。安卓端另外核对了 60 节与桌面端同源。实体手机尚未实测。[安卓验收范围](docs/ANDROID.md#本轮实测)
 
 ## 问题反馈和勘误
 
@@ -155,4 +155,4 @@ Windows v1.0.1 在断网环境中连续启动了三次，核对了自测勾选�
 
 建议引用：
 
-> 《高等量子力学阅读器》，憨味米和 Chat GPT 制作；主线依据 J. J. Sakurai、Jim Napolitano《现代量子力学（原书第3版）》中文版；内容 HWM-AQM-WEB-20261116-v1，2026-11-20 修订，App v1.0.1。
+> 《高等量子力学阅读器》，憨味米和 Chat GPT 制作；主线依据 J. J. Sakurai、Jim Napolitano《现代量子力学（原书第3版）》中文版；内容 HWM-AQM-WEB-20261116-v1，内容修订 2026-11-29-f191a9924a，App v1.0.1。

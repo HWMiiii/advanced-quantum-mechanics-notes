@@ -1,1 +1,2 @@
-ab50fb669a2d41261b1bdbf4feab2e979dc177b606ab0e0c79431bfb5c22a34c  Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip
+cb36db69b8ed80400bf0fa1688aae114d7107475d3e3fbe7b5d86c06482161dc  Advanced-Quantum-Mechanics-Reader-v1.0.1-win-x64.zip
+3280f2cbc1bceada11dd7a0c32fcaf6538e5100ec46cba29a8a73382a7198ef2  Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk

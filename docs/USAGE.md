@@ -4,7 +4,7 @@
 
 ## 安装与启动
 
-从 [Release](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/latest) 下载完整 App ZIP 与 SHA256SUMS.txt，核对文件大小和 SHA-256 后完整解压。双击 `高等量子力学阅读器.exe`，等待启动校验。无需安装 Obsidian。
+从 [Release](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/content-2026-11-29-f191a9924a) 下载完整 App ZIP 与 SHA256SUMS.txt，核对文件大小和 SHA-256 后完整解压。双击 `高等量子力学阅读器.exe`，等待启动校验。无需安装 Obsidian。
 
 不要在压缩包预览窗口内运行；不要只复制 EXE；不要删除同目录的 runtime、DLL、配置、公钥、签名和许可文件。将其放在自己拥有的本地磁盘路径，避免 UNC 网络共享路径。
 
@@ -12,7 +12,7 @@ Windows x64 需要 .NET Framework 4.8 或兼容的 4.8.1；WebView2 固定运行
 
 ## 阅读
 
-左侧目录按 8 章 60 节组织。进入一节后，可切换讲解、计算笔记和习题，沿上下节继续阅读。`Ctrl+K` 打开全文搜索，也可以点击搜索按钮；支持按材料类别筛选。
+左侧目录按 8 章 60 节组织。首次学习可直接在本节主讲页跟着推导和算例，先独立尝试页内变式，再展开答案。需要更多练习时可切换到计算笔记或配套习题。`Ctrl+K` 打开全文搜索，也可以点击搜索按钮；支持按材料类别筛选。
 
 主笔记公式已预排为本地矢量图，补充习题站自带 KaTeX 和字体，不需要联网获取公式服务。图片可放大，长公式和宽表格可横向查看。
 

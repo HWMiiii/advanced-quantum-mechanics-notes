@@ -1,18 +1,18 @@
 # 安卓离线版 v1.0.1
 
-**憨味米和 Chat GPT 制作。** 2026-11-28 首次发布安卓版，沿用 Windows v1.0.1 的学习内容（2026-11-20 修订），另做手机布局、Android PDF 和打印适配。
+**憨味米和 Chat GPT 制作。** 安卓版与 Windows 版使用同一份 2026-11-29 修订的自学讲义。主讲页有完整推导、插图、算例和可展开的变式题解答。
 
-**[直接下载 APK](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/android-v1.0.1/Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk)** · [对应 Release](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/android-v1.0.1) · [返回项目介绍](../README.md)
+**[直接下载 APK](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/download/content-2026-11-29-f191a9924a/Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk)** · [对应 Release](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/content-2026-11-29-f191a9924a) · [返回项目介绍](../README.md)
 
 ## 适合谁、包含什么
 
 面向物理系本科高年级学生、研究生，以及具有线性代数、微积分和量子力学基础的自学者。主线依据 J. J. Sakurai（樱井纯）、Jim Napolitano《现代量子力学（原书第3版）》中文版整理，是非官方、AI 辅助学习资料。
 
-覆盖 8 章、60 节、214 篇主站材料、179 幅笔记图片、303 项附件；保留补充学习站的 171 道习题、47 个知识点专题和 20 份附录 PDF。各材料的来源、历史记录和待核对项按原资料保留。整本主教材 PDF 不随包分发。
+覆盖 8 章、60 节、214 篇主站材料、187 幅笔记图片、311 项附件；保留补充学习站的 171 道习题、47 个知识点专题和 20 份附录 PDF。各材料的来源、历史记录和待核对项按原资料保留。整本主教材 PDF 不随包分发。
 
-支持中文目录、同节讲解/笔记/习题切换、432 个条目的全文搜索、图片放大、脚注、内部链接、亮暗主题、字号、横屏、续读和 1,467 项自测勾选。171 道补充题保留各自的“本题第一步”。主站公式以本地矢量图像显示，补充站使用随包的 KaTeX 和字体，无需联网排版。宽公式可在公式区域横向滑动。
+支持中文目录、同节讲解/笔记/习题切换、432 个条目的全文搜索、图片放大、脚注、内部链接、亮暗主题、字号、横屏、续读和自测勾选。171 道补充题保留各自的“本题第一步”。主站公式以本地矢量图像显示，补充站使用随包的 KaTeX 和字体，无需联网排版。宽公式可在公式区域横向滑动。
 
-**材料准备完成不表示读者已经学会；软件验收不等于数学内容全部正确。** 请配合原著、课程和自己的推导使用。
+**材料准备完成不表示读者已经学会；软件验收不等于数学内容全部正确。** 可直接使用每节主讲页跟算，遇到需要核对的引文时再查阅原著。
 
 ## 安装
 
@@ -36,18 +36,18 @@ APK 不包含本项目的原生 ABI 库，同一安装文件可供兼容的 ARM/
 
 | 项目 | 本版值 |
 |---|---|
-| Android 版本 / GitHub 标签 | `1.0.1` / `android-v1.0.1` |
+| Android 版本 / GitHub 标签 | `1.0.1` / `content-2026-11-29-f191a9924a` |
 | 包名 | `cn.hanweimi.aqm.android` |
 | 系统最低版本 / 目标版本 | API 26 / API 35 |
-| 内容版本 | `HWM-AQM-WEB-20261116-v1`，2026-11-20 修订 |
+| 内容版本 | `HWM-AQM-WEB-20261116-v1`，修订 `2026-11-29-f191a9924a` |
 | 安卓适配日期 | 2026-11-28 |
-| APK 大小 | 166,122,024 字节，约 166.1 MB / 158.4 MiB |
-| 加密资源 | 23,955 项；含原内容的全部 23,953 项资源及 2 项手机适配资源 |
+| APK 大小 | 169,247,272 字节，约 169.2 MB / 161.4 MiB |
+| 加密资源 | 25,074 项，包含手机适配资源 |
 
 APK SHA-256：
 
 ```text
-7afdd639526e38736c7fbb0f9bf8f132aca1f7567a6bc07bfd974f8d7ee95dc6
+3280f2cbc1bceada11dd7a0c32fcaf6538e5100ec46cba29a8a73382a7198ef2
 ```
 
 APK 安装签名证书 SHA-256：
@@ -62,7 +62,7 @@ eae77da14c1ce97f7be355291f98a65aaeb400952258d3b2e9b655e75fac1d5b
 Get-FileHash -LiteralPath '.\Advanced-Quantum-Mechanics-Reader-v1.0.1-Android.apk' -Algorithm SHA256
 ```
 
-Release 仅附 APK。公开内容校验公钥、资源清单及签名也在 APK 内：`assets/content-public.pem`、`assets/content-index.json`、`assets/content-index.sig`；加密内容为 `assets/content.aqm`。这些是可直接从 APK ZIP 容器读取的公开验证材料，不包含内容签名私钥或 APK 升级私钥。
+发布页提供安卓 APK、Windows ZIP 和两端的 SHA-256 校验值。公开内容校验公钥、资源清单及签名也在 APK 内：`assets/content-public.pem`、`assets/content-index.json`、`assets/content-index.sig`；加密内容为 `assets/content.aqm`。这些是可直接从 APK ZIP 容器读取的公开验证材料，不包含内容签名私钥或 APK 升级私钥。
 
 **APK 安装签名与内容签名是两件事。** APK v2/v3 签名供 Android 检查安装文件和后续更新身份；独立 RSA-3072 内容签名认证资源索引，配合整包 SHA-256、分块 AES-256-GCM 和资源指纹在启动及读取时校验。它们不等于 Windows 发布者代码签名，也不代表 Google、作者或出版社的认证。SHA-256 本身不能独立证明发布者身份。
 
@@ -78,25 +78,10 @@ APK 没有互联网或广泛存储权限，不包含明文 Markdown/网页目录
 
 ## 本轮实测
 
-环境：本机 Android 15 / API 35 / x86_64 模拟器，1080×1920；System WebView 124.0.6367.219。关闭模拟器 Wi-Fi 和移动数据后完成安装包的实际运行测试。
+在 Android 15（API 35）x86_64 模拟器上安装本次 APK。启用飞行模式、关闭 Wi-Fi，保持教材 PDF 未关联，从首页进入两节主讲并展开各自的变式解答。
 
-| 检查 | 结果 |
-|---|---|
-| 正式 APK 安装、启动校验、断网运行 | 通过 |
-| 手机目录、同节材料切换、全文搜索、内部链接、脚注往返、图片放大 | 通过 |
-| 狄拉克方程复杂公式、宽公式局部横向滑动、亮暗主题、字号与横屏 | 通过 |
-| 171 道补充题 | 2,309 个解答公式、171 个第一步提示，未发现 KaTeX 渲染错误 |
-| 47 个知识点专题 | 1,117 个数学排版实例，未发现 KaTeX 渲染错误 |
-| 完全结束进程后重启 | 续读位置、自测勾选、主题和字号恢复 |
-| 内置 PDF | 内存读取、翻页、直接跳页、返回正文通过 |
-| 用户本地 PDF | 用独立的 600 页合成测试文件完成系统选择、23 页跳转、重启后打开、取消关联；未改动原文件 |
-| Android 系统打印 | 实际保存 9 页 PDF，逐页提取检查均有制作署名和安卓版本；预览可正常显示 |
-| 版本与校验入口 | 正式界面可点击并完成校验 |
-| 修改内容 / 修改内容签名 | 两种样本都保留有效 APK 安装签名；实际安装后均被启动内容校验拒绝，未创建阅读视图 |
-| 封装全量检查 | 23,955 项资源、24,269 个认证块的认证、解压长度和 SHA-256 均通过；原 23,953 项资源全部保留 |
-| APK 审查 | ZIP CRC、对齐、v2/v3 安装签名通过；无调试模式、测试入口、互联网权限、明文笔记或签名私钥 |
+- §1.1 的磁极偏转图和三级分析器图均能显示。同一末端负口的两个分母分别写为 25/50 和 25/100；换用 240 个已制备原子的变式给出 60/120、60/240。
+- §6.2 的式（6.36）、源项、局域积分与远场展开在标准手机宽度下分行显示。改变第二块源的强度和路径差后，可核对相对于单源的强度比 1/4 和 9/4。
+- 60 节安卓正文与同次 Windows 内容包逐节比对，正文引用的 9,244 份不同公式和图像资源逐字节匹配。APK 的 v2、v3 签名均通过验证。
 
-<img src="../assets/android-reader-formulas.png" width="320" alt="Android 15 模拟器中狄拉克方程页面的实际排版截图">
-
-
-以上是软件与封装验收。尚未实测实体手机、其他 Android 版本、厂商定制系统、电子墨水设备和实体打印机；不把验收通过写成数学内容全部无误。原笔记、教材和 Windows 成品的 810 个基线文件指纹均与制作前一致。
+本次操作实测在模拟器上进行。实体手机、其他 Android 版本和厂商定制系统尚未实测。上一版的 PDF 和系统打印等专项记录可查 [2026-11-28 安卓首发说明](https://github.com/HWMiiii/advanced-quantum-mechanics-notes/releases/tag/android-v1.0.1)。

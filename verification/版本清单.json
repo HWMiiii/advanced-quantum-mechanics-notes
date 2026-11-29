@@ -4,7 +4,7 @@
   "appVersion": "1.0.1",
   "appEdition": "HWM-AQM-APP-v1.0.1",
   "contentEdition": "HWM-AQM-WEB-20261116-v1",
-  "contentRevision": "2026-11-20",
+  "contentRevision": "2026-11-29-f191a9924a",
   "credit": "憨味米和 Chat GPT 制作",
   "platform": "Windows x64 / .NET Framework 4.8",
   "runtimeVersion": "157.0.4341.60",
@@ -1318,13 +1318,13 @@
     },
     {
       "path": "先读我.txt",
-      "bytes": 5213,
-      "sha256": "e8579c55a7f296122b1c6c8413340f34a2c0110e268b0abdb13a10a026300083"
+      "bytes": 5160,
+      "sha256": "71e6c56c70ac0b6d88a9f0acacf13a3be0c7a9c9b225518ba540e18d3a559e05"
     },
     {
       "path": "内容范围清单.json",
-      "bytes": 49267,
-      "sha256": "b70e3e2da1f615d739aed329523407c0117172e948133384e6ec8b2ea570d6d3"
+      "bytes": 49278,
+      "sha256": "767b25d4c32c2ea808d7ee6c1064f66ddf1b7d3597b2cc02c2fd6edc3912b8a8"
     },
     {
       "path": "版本校验公钥.pem",
@@ -1334,7 +1334,7 @@
     {
       "path": "署名与使用说明.txt",
       "bytes": 1500,
-      "sha256": "deff978c249cb530ea18c78ce1dd392fe52a8e608f5c10b351049c67b7994906"
+      "sha256": "bee29f14db32345cdfee80757ff1a8f3a674f8896ae3a9bd848bf6175e3d2b2d"
     },
     {
       "path": "许可与说明/KaTeX-LICENSE.txt",
@@ -1388,13 +1388,13 @@
     },
     {
       "path": "验收说明.txt",
-      "bytes": 1004,
-      "sha256": "5eabfe3471dcbf9876c141ff7b25f0ca9e671708779059a2f7d4e089af2da293"
+      "bytes": 1015,
+      "sha256": "dfcd5175da51863d1b14279b06d38b047fa76a7dbcaaeb4cb6a6915a1b41dd00"
     },
     {
       "path": "高等量子力学阅读器.exe",
-      "bytes": 168695296,
-      "sha256": "f3009222f07d7d691da25c9a32fe500c6fd91a58c8ea51c94e9af856396d217a"
+      "bytes": 171834880,
+      "sha256": "ded7af483a0a2b80f83fcd5efab644cd4b7bca0e4fa972acaa2669884a7644b9"
     },
     {
       "path": "高等量子力学阅读器.exe.config",

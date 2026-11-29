@@ -2,17 +2,17 @@
   "appId": "cn.hanweimi.aqm.reader",
   "appVersion": "1.0.1",
   "appEdition": "HWM-AQM-APP-v1.0.1",
-  "contentRevision": "2026-11-20",
+  "contentRevision": "2026-11-29-f191a9924a",
   "contentEdition": "HWM-AQM-WEB-20261116-v1",
   "credit": "憨味米和 Chat GPT 制作",
   "stats": {
     "pages": 214,
     "chapters": 60,
     "bookChapters": 8,
-    "images": 179,
-    "attachments": 303,
-    "formulas": 39861,
-    "uniqueFormulas": 23316
+    "images": 187,
+    "attachments": 311,
+    "formulas": 42025,
+    "uniqueFormulas": 24427
   },
   "categories": {
     "项目": 16,
@@ -26,13 +26,13 @@
       "title": "高等量子力学",
       "category": "项目",
       "section": "项目",
-      "sourceSha256": "46d9466b319c51c603c8c8cf410db78e13f4a05b95d871372020c0212dfe7817"
+      "sourceSha256": "b3de79ccbf109a2ec720b20e3331352d2b821c16c998fc5d71e2579eba47fd32"
     },
     {
       "title": "1.1 斯特恩—盖拉赫实验",
       "category": "讲解内容",
       "section": "1.1",
-      "sourceSha256": "6237c5d9e016bbd321067db6fb15a7bab76371ee44971971f017f9f05ba93370"
+      "sourceSha256": "a0d3a695401064304e285388e905a43c3a59ad4d6ef1d7c7d9adb18827c36036"
     },
     {
       "title": "1.1 补充推导：投影、相位与一般方向",
@@ -44,7 +44,7 @@
       "title": "1.2 右矢、左矢和算符",
       "category": "讲解内容",
       "section": "1.2",
-      "sourceSha256": "1c6a3468acd3464adbd6c4ec3d4014a86180105ea3f2e5de2446ddbac4538e22"
+      "sourceSha256": "ee2c453a8271274af11768f12510e054896b35e2cddba05b938afd5f5e0a7cb7"
     },
     {
       "title": "1.2 计算示例与易错辨析",
@@ -56,7 +56,7 @@
       "title": "1.3 基右矢和矩阵表示",
       "category": "讲解内容",
       "section": "1.3",
-      "sourceSha256": "984eb028a6c66f2e3b6c72e7ed934051f7d53f1791e556265e7592a10f859ff3"
+      "sourceSha256": "867c79462b1b36ccc62b3b5a2817e63cffafafc80a4142b84f79c2ca3a1405bb"
     },
     {
       "title": "1.3 计算示例与表象辨析",
@@ -68,7 +68,7 @@
       "title": "1.4 测量、可观测量和不确定性关系",
       "category": "讲解内容",
       "section": "1.4",
-      "sourceSha256": "19cf7b8a5a5f31684d9f43fff05f9f445f33f4fe3d3bf7a4d73992874a309ab0"
+      "sourceSha256": "a55afc7e67f8b36a3d62f7fa11a04c0e10366117e3c11d0e749d52036bbb9842"
     },
     {
       "title": "1.4 计算示例与概念辨析",
@@ -80,7 +80,7 @@
       "title": "1.5 基的改变",
       "category": "讲解内容",
       "section": "1.5",
-      "sourceSha256": "d03d85ed7c01d62eb9d5ff0e1f75257bf451bcc6bdf4ad42eb6719cb0c799555"
+      "sourceSha256": "e610ef3f12265b2772df516e064e367d1c742a763bbdb5d156f22450bb2a5df8"
     },
     {
       "title": "1.5 计算示例与概念辨析",
@@ -92,7 +92,7 @@
       "title": "1.6 位置、动量和平移",
       "category": "讲解内容",
       "section": "1.6",
-      "sourceSha256": "bff97ec7265afcedf8fd45cdabda81b249698e89738b992ee9addd8be2528f39"
+      "sourceSha256": "ed8a7e6b8c15492be6947949c4d19ff0e1669faf172a05c6d6f6161b754c2e99"
     },
     {
       "title": "1.6 计算示例与概念辨析",
@@ -104,7 +104,7 @@
       "title": "1.7 位置和动量空间中的波函数",
       "category": "讲解内容",
       "section": "1.7",
-      "sourceSha256": "5129c05c5137458bbdd39615b954265089b5a8870f753f5e9ceaa24e88d21803"
+      "sourceSha256": "5d8541bbc1e70e2a9a2621d99b9a14aac9d58761b9a427e601ea8f6169bff5a0"
     },
     {
       "title": "1.7 计算示例与概念辨析",
@@ -116,7 +116,7 @@
       "title": "2.1 时间演化和薛定谔方程",
       "category": "讲解内容",
       "section": "2.1",
-      "sourceSha256": "52414e24ccf483c86301bc92cffd4d492a6cf812fa4e74f0009ade1c62517e0b"
+      "sourceSha256": "75384891a167e9f99158f5d6b9449234630343e5acf3d4bf0ce2af951f02a37a"
     },
     {
       "title": "2.1 计算示例与概念辨析",
@@ -128,7 +128,7 @@
       "title": "2.2 薛定谔绘景与海森伯绘景",
       "category": "讲解内容",
       "section": "2.2",
-      "sourceSha256": "d5a530ce90a251475c4d45cb9d24a7467a338aa6e3bca7104681b681a95391e6"
+      "sourceSha256": "15242bc70ab80dbd6a4d230ca085724a4031b0ef040d73d758e987129dedb694"
     },
     {
       "title": "2.2 计算示例与概念辨析",
@@ -140,7 +140,7 @@
       "title": "2.3 简谐振子",
       "category": "讲解内容",
       "section": "2.3",
-      "sourceSha256": "f14a42951d9a0570871e09a37ce7a0bdbd9ed121d1a8c8968a8dbba58df75e68"
+      "sourceSha256": "e01a68379581f2af90e94d6bb65e0e38d65f9f2806c557596965e4b44028bc25"
     },
     {
       "title": "2.3 计算示例与概念辨析",
@@ -152,7 +152,7 @@
       "title": "2.4 薛定谔波动方程",
       "category": "讲解内容",
       "section": "2.4",
-      "sourceSha256": "c1732f0f56fa2d01429ee9c6a1e3395a6ec5b5d96190a1c9faa16d543f3ac3d5"
+      "sourceSha256": "767a201791478666eb194dc543fc4d25f152adea862155857f75f9c97c37f230"
     },
     {
       "title": "2.4 计算示例与概念辨析",
@@ -164,7 +164,7 @@
       "title": "2.5 薛定谔波动方程的基本解",
       "category": "讲解内容",
       "section": "2.5",
-      "sourceSha256": "017b3646c3bbf64f52385aefd912e461beebcc790114e79095d0c118bd4d7357"
+      "sourceSha256": "d97652563f5598913a812388a729c3d37b7ec2009ee09d6c57f2f15a38e3ebfe"
     },
     {
       "title": "2.5 计算示例与概念辨析",
@@ -176,7 +176,7 @@
       "title": "2.6 传播子和费曼路径积分",
       "category": "讲解内容",
       "section": "2.6",
-      "sourceSha256": "da5f8040d8ca6af9a8f31b54060f89dacb63904eda4787e802c5ac4c8aad51da"
+      "sourceSha256": "84cdd809c9b76610607a23e57f89191003600e0fb50021fd2de4cd402dce86c0"
     },
     {
       "title": "2.6 计算示例与概念辨析",
@@ -188,7 +188,7 @@
       "title": "2.7 势和规范变换",
       "category": "讲解内容",
       "section": "2.7",
-      "sourceSha256": "082725a518bdbaaadf7df0bef5050e098765fab2de402c4b07ac42f445f62b24"
+      "sourceSha256": "04b4109f2e8d7cd2cce32ae1953f9ee4958f46a109a9680b500ed37f4e036167"
     },
     {
       "title": "2.7 计算示例与概念辨析",
@@ -200,7 +200,7 @@
       "title": "3.1 旋转和角动量对易关系",
       "category": "讲解内容",
       "section": "3.1",
-      "sourceSha256": "8056240a0503039a000fbab2fb8d0032f1c727fdd7b1299dff25998ed0713e9e"
+      "sourceSha256": "6bc6481c890dc935d40e463566946bbafecd8d5a3be0540f100e3db5ccd49087"
     },
     {
       "title": "3.1 计算示例与概念辨析",
@@ -212,7 +212,7 @@
       "title": "3.10 自旋关联测量和贝尔不等式",
       "category": "讲解内容",
       "section": "3.10",
-      "sourceSha256": "0f15bcec85102f8bb55df2b24c9e80ffd0e7d642bf562cc36bcb61baead9bfd3"
+      "sourceSha256": "3550e6a4cbefbb2693cdeb73ef2f6b3843c97674a2b0f16cdacd412de08a4d8e"
     },
     {
       "title": "3.10 计算示例与概念辨析",
@@ -224,7 +224,7 @@
       "title": "3.11 张量算符",
       "category": "讲解内容",
       "section": "3.11",
-      "sourceSha256": "ef2ebd9a7dbab87550d11be4a6f352b654d168bf1d40a6f546e759585b32866a"
+      "sourceSha256": "2221bf70b19422998184b5adcf47a62e09577ebf2b0486e4cceeb2c3eb6ab475"
     },
     {
       "title": "3.11 计算示例与概念辨析",
@@ -236,7 +236,7 @@
       "title": "3.2 自旋1/2系统和有限旋转",
       "category": "讲解内容",
       "section": "3.2",
-      "sourceSha256": "d985d7cd3850c13f0606f25d2b688c9c797e3bfbcfb8f9543dabe63b4799108f"
+      "sourceSha256": "6a9b48e219f0e7028579e55e10d44e9dbd41631d57328aef9f3c9b2296bd6edc"
     },
     {
       "title": "3.2 计算示例与概念辨析",
@@ -248,7 +248,7 @@
       "title": "3.3 SO(3)、SU(2)和欧拉旋转",
       "category": "讲解内容",
       "section": "3.3",
-      "sourceSha256": "9045a7ccb6e7c07751d822ece3aa08debe6b3cd8052404a04ba2ec065d93af04"
+      "sourceSha256": "5796580267ae12b5965b304b6af275c010570d5ea8e66a585ed4a7fdf5d072e2"
     },
     {
       "title": "3.3 计算示例与概念辨析",
@@ -260,7 +260,7 @@
       "title": "3.4 密度算符及纯系综与混合系综",
       "category": "讲解内容",
       "section": "3.4",
-      "sourceSha256": "b9f746d4c11010f087eadb20164a0354f55039a7162c5e336893bd48c22e2053"
+      "sourceSha256": "badd73d186c8d98314195d9601bfd77bc262b56b3cfbe7383ce4d720236c70f4"
     },
     {
       "title": "3.4 计算示例与概念辨析",
@@ -272,7 +272,7 @@
       "title": "3.5 角动量的本征值和本征态",
       "category": "讲解内容",
       "section": "3.5",
-      "sourceSha256": "a75d0c7ebfbdf3c93b9de12b2e5c7a435e7f4c4e41bd0231df5ed4f4b8974ac9"
+      "sourceSha256": "2a22d73fbf5d45638f13ec0ae88b7efbf2329f8f07364cd13c076791eeb47c02"
     },
     {
       "title": "3.5 计算示例与概念辨析",
@@ -290,13 +290,13 @@
       "title": "3.6 轨道角动量",
       "category": "讲解内容",
       "section": "3.6",
-      "sourceSha256": "646c07f411283c558e34a9e7752ad9b4d37e54bbe0ee098ee9b5a3237c37339e"
+      "sourceSha256": "c00fe80abef51177dfab8b0a0acc36ae4e6d8f5ed4d7d87eb7d46c0d3721e212"
     },
     {
       "title": "3.7 中心势的薛定谔方程",
       "category": "讲解内容",
       "section": "3.7",
-      "sourceSha256": "64ca0c9cd4ab2261a42aa6ffceb25f64a35de6bfe8b617838632bf1fbf927140"
+      "sourceSha256": "aa8d59665da2f984701943e63a7071dea3b8f4d58294461e9f145a3c23fceb14"
     },
     {
       "title": "3.7 计算示例与概念辨析",
@@ -308,7 +308,7 @@
       "title": "3.8 角动量的叠加",
       "category": "讲解内容",
       "section": "3.8",
-      "sourceSha256": "d8b984a8e37e815a5cbf6c205f9cbeced3027391aecc5beda20d20db9d49fd71"
+      "sourceSha256": "a0eb1f54943814ff2f1631bf79eaca0c148b6234eef1c9d342c04fc71417d46c"
     },
     {
       "title": "3.8 计算示例与概念辨析",
@@ -320,7 +320,7 @@
       "title": "3.9 角动量的施温格振子模型",
       "category": "讲解内容",
       "section": "3.9",
-      "sourceSha256": "3d5e57c6c48b112e9a05bdb53f8d5397beb7a4d07afaf6030c179e09c03b215f"
+      "sourceSha256": "03c8184760dd40607d51a0bcc02a19630daa22f50e2b2ff797cf1fdf7af6fa96"
     },
     {
       "title": "3.9 计算示例与概念辨析",
@@ -332,7 +332,7 @@
       "title": "4.1 对称性、守恒定律和简并性",
       "category": "讲解内容",
       "section": "4.1",
-      "sourceSha256": "bccdff537eaf6b54078a156a33e3816a0872ea148b7c818448e1ff9b1ac13e9f"
+      "sourceSha256": "577fb76fe2c44c71c307517d745216a8d07ce251f3c535f58ee5493934f4ec97"
     },
     {
       "title": "4.1 计算示例与概念辨析",
@@ -344,7 +344,7 @@
       "title": "4.2 分立对称性、宇称或空间反演",
       "category": "讲解内容",
       "section": "4.2",
-      "sourceSha256": "30941097f64be783f913aa6315c9f2afadaba8642355f0bba796ea0921336153"
+      "sourceSha256": "d353acf85cfc98f91ecad4908d39e0ab4cfb7621a5cae2d6adb8661f2f91c90d"
     },
     {
       "title": "4.2 计算示例与概念辨析",
@@ -356,7 +356,7 @@
       "title": "4.3 晶格平移作为分立对称性",
       "category": "讲解内容",
       "section": "4.3",
-      "sourceSha256": "1ea6f0cad88a1765fa03cd46fadec13da0f56d783bfcc3b6639d15e4702a2cd7"
+      "sourceSha256": "4eb4663ccac48bc3f919955b59c1d86b0cef708eb1f809c5a1a179e2ace258c7"
     },
     {
       "title": "4.3 计算示例与概念辨析",
@@ -368,7 +368,7 @@
       "title": "4.4 时间反演分立对称性",
       "category": "讲解内容",
       "section": "4.4",
-      "sourceSha256": "6be94fe169c0adc84fdc7feab887f7160293723c9cb857f924b7d03076a4ab98"
+      "sourceSha256": "c1f7fb52bab96129cd76dac8e168f7fc556b8a61ee026599b1c0c75bf7fa761d"
     },
     {
       "title": "4.4 计算示例与概念辨析",
@@ -380,7 +380,7 @@
       "title": "5.1 时间无关微扰论：非简并情况",
       "category": "讲解内容",
       "section": "5.1",
-      "sourceSha256": "60d0f84e1e47a5278be90ae8a1c8900e7dd55da9fd6cd9651818f7a95d57463c"
+      "sourceSha256": "cbdb7f365279ba45a8393dd4ebbfe5dc1421665169015c2b80be7cfc13afd3ad"
     },
     {
       "title": "5.1 计算示例与概念辨析",
@@ -392,7 +392,7 @@
       "title": "5.2 时间无关微扰理论：简并情况",
       "category": "讲解内容",
       "section": "5.2",
-      "sourceSha256": "7fbfc74402a8f67e8a633fbe16bdede55908400796204d812d2de639356663b1"
+      "sourceSha256": "27b21ff9c434977f8e28680317659bfaca79c4d8aacb60f6400f855bc6708d96"
     },
     {
       "title": "5.2 计算示例与概念辨析",
@@ -404,7 +404,7 @@
       "title": "5.3 类氢原子：精细结构和塞曼效应",
       "category": "讲解内容",
       "section": "5.3",
-      "sourceSha256": "2c6c56e2f5010450d5ee3599738f71a9f68e7f4880209cc6ca9c0e4bea1554f6"
+      "sourceSha256": "f1fb520d87f91038a2a7cf896cbd8c14f8f8cd9037f05782baa647c9a05bea52"
     },
     {
       "title": "5.3 计算示例与概念辨析",
@@ -416,7 +416,7 @@
       "title": "5.4 变分法",
       "category": "讲解内容",
       "section": "5.4",
-      "sourceSha256": "f896a3d73d6776612f670dffb1b005d1dc84e6e45ba44196202eaa998cf53eb6"
+      "sourceSha256": "3fa1da06a0bcde95348e8aef31834b527431c61811dbb7e9ff02e85ec0c96bd8"
     },
     {
       "title": "5.4 计算示例与概念辨析",
@@ -428,7 +428,7 @@
       "title": "5.5 含时势：相互作用绘景",
       "category": "讲解内容",
       "section": "5.5",
-      "sourceSha256": "0ccb6bfdb570b4e0ee7fbdbb0e9c9b933184acfed385bda1383daa4430cf84d1"
+      "sourceSha256": "1cb32db9c13302dcdca370737047cb679e22769db5d7302edab20028e048ca50"
     },
     {
       "title": "5.5 计算示例与概念辨析",
@@ -440,7 +440,7 @@
       "title": "5.6 极端时间相关的哈密顿量",
       "category": "讲解内容",
       "section": "5.6",
-      "sourceSha256": "8e5503081b5ba12ebd6f8928bf6f9288ca27821dd695a875900de5e6186e2af5"
+      "sourceSha256": "ddbc218fe85a649003d5ea97c8ed23b47dcdc6918417fcc629aac0d071e01d97"
     },
     {
       "title": "5.6 计算示例与概念辨析",
@@ -452,7 +452,7 @@
       "title": "5.7 时间相关微扰理论",
       "category": "讲解内容",
       "section": "5.7",
-      "sourceSha256": "f55a2e60416968b7708e2983f7f99fe0d49c95ae04d7b761be1b0ca11887b09c"
+      "sourceSha256": "87cc95c43163e80a8b2be53476b3823068532f0c696ba4997468fd90c062d584"
     },
     {
       "title": "5.7 计算示例与概念辨析",
@@ -470,7 +470,7 @@
       "title": "5.8 与经典辐射场相互作用的应用",
       "category": "讲解内容",
       "section": "5.8",
-      "sourceSha256": "df0d65e4b44fd7c291c37b33812e02ba55756a4ad6fdd78121e8b833f5dfda2f"
+      "sourceSha256": "cefd44a5fe2b0842e79c38b3b5bfb9a2eefc9cd4161abd4711a8918493927e18"
     },
     {
       "title": "5.8 光电效应与自发辐射",
@@ -494,7 +494,7 @@
       "title": "5.9 能量移动和衰变宽度",
       "category": "讲解内容",
       "section": "5.9",
-      "sourceSha256": "994022ab0e5acbf08ad194beddda5161b2dde4022eabb3ebe2ba2cb8af93dda3"
+      "sourceSha256": "6a91ada8bfd777215eed776a40d2c0cc26060b4593cd77638c313473a5c6feef"
     },
     {
       "title": "5.9 计算示例与概念辨析",
@@ -506,7 +506,7 @@
       "title": "6.1 时间相关微扰的散射",
       "category": "讲解内容",
       "section": "6.1",
-      "sourceSha256": "80fd36a7d312d0a0796d6a2c823853043450e64807dda912b5e614c6cde59c4a"
+      "sourceSha256": "f7ed336edfe75b3dea0f251c3f61f56d2acbc3a9196c061650ab815986b01776"
     },
     {
       "title": "6.1 计算示例与概念辨析",
@@ -518,7 +518,7 @@
       "title": "6.2 散射振幅",
       "category": "讲解内容",
       "section": "6.2",
-      "sourceSha256": "5d5c068f18da54f5d9a9d73e187ab4e26e87027f255e86096aec524cb8843922"
+      "sourceSha256": "5ee0e7e7a365dc14cdee6167be6b046931da408fc6519a430d98a9b1c8175d18"
     },
     {
       "title": "6.2 计算示例与概念辨析",
@@ -530,7 +530,7 @@
       "title": "6.3 玻恩近似",
       "category": "讲解内容",
       "section": "6.3",
-      "sourceSha256": "f78712ad064c5c2f92667b1a21dda5f9ba8ac21e470d3ed5b323eed61e545fba"
+      "sourceSha256": "41d08588618a8fd88da72ded5d053a15beaa13b3a00fcc20d6bd32076891ab07"
     },
     {
       "title": "6.3 计算示例与概念辨析",
@@ -542,7 +542,7 @@
       "title": "6.4 相移和分波",
       "category": "讲解内容",
       "section": "6.4",
-      "sourceSha256": "f590a98a234f482742864ce006952900d5c303ee5e01bb7efb43eb74f05a23c1"
+      "sourceSha256": "e98f9f39ed126f94cfa2b3ace9d1bd88e4a7d973c56fe6eb0f3e9498fa596a8f"
     },
     {
       "title": "6.4 计算示例与概念辨析",
@@ -554,7 +554,7 @@
       "title": "6.5 程函近似",
       "category": "讲解内容",
       "section": "6.5",
-      "sourceSha256": "03bd8a3caf72282bf6f01773faacdab6756f5b36f9fc4bc28080746250f85968"
+      "sourceSha256": "079631d73c5e2f31642b95ea6498d0ce6695e93e07128be6d4a499e4524b8fdd"
     },
     {
       "title": "6.5 计算示例与概念辨析",
@@ -566,7 +566,7 @@
       "title": "6.6 低能散射和束缚态",
       "category": "讲解内容",
       "section": "6.6",
-      "sourceSha256": "0a570bab31dc3c1fc81fff5d8643386b8f2cee63ff3a74fd94b15b8bef0cacb0"
+      "sourceSha256": "84477b1b31f94ff92bd9cb8cf7b7887306e1a789337152fad8bde825465a4d2e"
     },
     {
       "title": "6.6 计算示例与概念辨析",
@@ -578,7 +578,7 @@
       "title": "6.7 共振散射",
       "category": "讲解内容",
       "section": "6.7",
-      "sourceSha256": "9e02c654b17b40a920f5a29b6865b3750fb0ac9bfd55323c1716e96c91df1eb2"
+      "sourceSha256": "5736477454218b41718112780dc7ec2df9b37fb9799f747a6e178a08ed928521"
     },
     {
       "title": "6.7 计算示例与概念辨析",
@@ -590,7 +590,7 @@
       "title": "6.8 在散射中关于对称性的思考",
       "category": "讲解内容",
       "section": "6.8",
-      "sourceSha256": "e4f47644f163b4b3fe83addb9af4a41c140751f20fd5abc1a6c7459f949b5a3d"
+      "sourceSha256": "1d9d98101d264af09475bd3900cffc5dc5496f6a37c4d3ea6a85655bf2057850"
     },
     {
       "title": "6.8 计算示例与概念辨析",
@@ -608,13 +608,13 @@
       "title": "6.9 非弹性电子–原子散射",
       "category": "讲解内容",
       "section": "6.9",
-      "sourceSha256": "bc113b9ea74afa7d82c98a7453852617430cd8de5213987e955340ef02d2965e"
+      "sourceSha256": "72c12ed1ebb66e09e9ebce16cf5a9e2fface1eae98fa29701a3d52eedf8f32ca"
     },
     {
       "title": "7.1 置换对称性",
       "category": "讲解内容",
       "section": "7.1",
-      "sourceSha256": "aa630becd583a368acc02ddd534a3697846b20ee5f706af6cd9c635a4e481666"
+      "sourceSha256": "eb5995ebcf4dbbdceeca9d8cb8c0642e0d8321e6264bff8c37859d41ff2374e9"
     },
     {
       "title": "7.1 计算示例与概念辨析",
@@ -626,7 +626,7 @@
       "title": "7.2 对称化假定",
       "category": "讲解内容",
       "section": "7.2",
-      "sourceSha256": "ff440fe342b8388466dd0a16f1b60e223c29bcf5086029edb7fc0e048e67579d"
+      "sourceSha256": "aa5147a02e0ad727903d583c0ad99fb40e396b6746694073c3f9cb74d9029941"
     },
     {
       "title": "7.2 计算示例与概念辨析",
@@ -638,7 +638,7 @@
       "title": "7.3 双电子系统",
       "category": "讲解内容",
       "section": "7.3",
-      "sourceSha256": "db2c4f987cbd4621b366c50aec1557c312591a25242b417e2a7a0ed1f687e26a"
+      "sourceSha256": "72daf6d41cf513f9656239ff036a4915ff7f56e1b610cdca15dce8791089bfd0"
     },
     {
       "title": "7.3 计算示例与概念辨析",
@@ -650,7 +650,7 @@
       "title": "7.4 氦原子",
       "category": "讲解内容",
       "section": "7.4",
-      "sourceSha256": "47ce10daa7ae297e39bda69c7baedd675078b6282667ad97221d0a46d7a08c31"
+      "sourceSha256": "9addcda75ffc08c552ffcff9b9a267be9780d67a041fefcdb786fba7f0ec838d"
     },
     {
       "title": "7.4 计算示例与概念辨析",
@@ -662,7 +662,7 @@
       "title": "7.5 多粒子态",
       "category": "讲解内容",
       "section": "7.5",
-      "sourceSha256": "9637676941d988e2cb35943c1008a3f93b6f174dc17584d9753ea293b922a150"
+      "sourceSha256": "85e3a6e324876d15f86c9b15aff2e68f288017bbe08b425a975a54fc2559ccd8"
     },
     {
       "title": "7.5 计算示例与概念辨析",
@@ -674,7 +674,7 @@
       "title": "7.6 密度泛函理论",
       "category": "讲解内容",
       "section": "7.6",
-      "sourceSha256": "3a0ce419e96782245d0c67732eb73f64f2a2e8388bddb658a108f04de96bcca3"
+      "sourceSha256": "6b4f24d258f9cc2ff1e9334fe9927a2a7adbdcf6dc25e7481b70e1c4ce02661c"
     },
     {
       "title": "7.6 计算示例与概念辨析",
@@ -692,13 +692,13 @@
       "title": "7.7 量子场",
       "category": "讲解内容",
       "section": "7.7",
-      "sourceSha256": "39f8a62766c42f982ca01d208bb6eb1e92fbf68aeb3efc1e192498bb6ce131ec"
+      "sourceSha256": "9cc8e5e9d4f32afb6aa1bd49a3609101a7616965767f320969227691b428e0e6"
     },
     {
       "title": "7.8 电磁场的量子化",
       "category": "讲解内容",
       "section": "7.8",
-      "sourceSha256": "e8bda1916174f43d8e184559ba704066d6ec030ce46b306690b284f1ed76d810"
+      "sourceSha256": "dd44b3ef5ffc9d69cd3d2ae58c31e40e17fd6f86edca44feb717e95ef5a0870f"
     },
     {
       "title": "7.8 计算示例与概念辨析",
@@ -710,7 +710,7 @@
       "title": "8.1 到达相对论量子力学的途径",
       "category": "讲解内容",
       "section": "8.1",
-      "sourceSha256": "6c9b038d8a26707ca6076fd11ded4a81e663b411dfd1012497ce47f8d1228e1e"
+      "sourceSha256": "2384ad432e46e6bd01f36759c60caf463895dd541b76b81e148380f57daa9f7a"
     },
     {
       "title": "8.1 计算示例与概念辨析",
@@ -722,7 +722,7 @@
       "title": "8.2 狄拉克方程",
       "category": "讲解内容",
       "section": "8.2",
-      "sourceSha256": "c91f8b962cd83da70d005645969fda47fb5af4b043873997a9c20b6159240605"
+      "sourceSha256": "3a06f2b82ece6ce8079be0002c2eba21596629c85413c91326b4869aa9ca2661"
     },
     {
       "title": "8.2 计算示例与概念辨析",
@@ -734,7 +734,7 @@
       "title": "8.3 狄拉克方程的对称性",
       "category": "讲解内容",
       "section": "8.3",
-      "sourceSha256": "76a472fd88d9652eb76ce6cd350ec814e80bd56026cec9f9e800c4df5a97771b"
+      "sourceSha256": "5dd4c7dcdb335ce0a71e0c6b4b430bb7a0cdee16de820164ce2510828d122af6"
     },
     {
       "title": "8.3 计算示例与概念辨析",
@@ -746,7 +746,7 @@
       "title": "8.4 中心势问题的解",
       "category": "讲解内容",
       "section": "8.4",
-      "sourceSha256": "4f65c6858977ba5855a3abbdb3ea1164fee684362d37893a4285044722ea66a2"
+      "sourceSha256": "b6bc8f3d51d60caf41ceef4bffeb37d9a3cccefc8e8efa5c9952dc4e3e4a6877"
     },
     {
       "title": "8.4 计算示例与概念辨析",
@@ -758,7 +758,7 @@
       "title": "8.5 相对论量子场论",
       "category": "讲解内容",
       "section": "8.5",
-      "sourceSha256": "84f52ceb7e81eb32a0dcc689c01ccf8e37486789c3b1dd7cedfe55d0a400cdbb"
+      "sourceSha256": "e1014c3ea53005cc3ae6e3a604ce575665a35d36d253791dcadefa9439a2bbbe"
     },
     {
       "title": "8.5 计算示例与概念辨析",
